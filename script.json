@@ -1,0 +1,190 @@
+{
+  "title": "Shaadi mein mithai ki chori - Part 1",
+  "part": 1,
+  "handle": "@YourChannel",
+  "followLine": "Sahi jawab Part 2 mein - follow karo!",
+  "lead": 0.3,
+  "outro": 1.4,
+  "music": "tension",
+  "cast": {
+    "RAMU": {
+      "name": "RAMU",
+      "role": "NAUKAR",
+      "tag": "g",
+      "gender": "m",
+      "age": "adult",
+      "skin": "#E2A97E",
+      "hair": "short",
+      "head": "gamcha",
+      "headC": "#C8323A",
+      "mustache": "thin",
+      "top": "kurta",
+      "topC": "#F4F1EA",
+      "sleeves": "half",
+      "scarf": "#C8323A",
+      "scarfPat": "check",
+      "bottom": "dhoti",
+      "bottomC": "#F4F1EA",
+      "border": "#3E9A5A"
+    },
+    "DHANNU": {
+      "name": "DHANNU MAMA",
+      "role": "DABANG",
+      "tag": "y",
+      "gender": "m",
+      "age": "adult",
+      "build": "fat",
+      "skin": "#B97B52",
+      "head": "safa",
+      "headC": "#E8892B",
+      "headC2": "#FFE27A",
+      "mustache": "handlebar",
+      "top": "kurta",
+      "topC": "#7E2433",
+      "vest": "#2A2A30",
+      "bottom": "pyjama",
+      "bottomC": "#EFE3C6",
+      "propL": "lathi"
+    },
+    "MUNSHI": {
+      "name": "MUNSHI JI",
+      "role": "PANCHAYAT",
+      "tag": "o",
+      "gender": "m",
+      "age": "old",
+      "skin": "#E2A97E",
+      "hair": "bald",
+      "head": "topi",
+      "headC": "#FFFFFF",
+      "mustache": "bushy",
+      "beard": "short",
+      "glasses": true,
+      "tilak": true,
+      "top": "kurta",
+      "topC": "#F4E9D0",
+      "vest": "#8B6B3E",
+      "bottom": "dhoti",
+      "bottomC": "#F4F1EA",
+      "prop": "paper"
+    },
+    "MUNNI": {
+      "name": "MUNNI",
+      "role": "RAMU KI PATNI",
+      "tag": "b",
+      "gender": "f",
+      "age": "adult",
+      "skin": "#D59A6E",
+      "hair": "bun",
+      "head": "pallu",
+      "top": "blouse",
+      "topC": "#3E9A5A",
+      "bottom": "saree",
+      "bottomC": "#E26D9B",
+      "palluC": "#E26D9B",
+      "border": "#F2C230",
+      "bindi": true
+    }
+  },
+  "lines": [
+    {
+      "text": "शादी के घर में, मिठाई का एक पूरा डिब्बा गायब हो गया!",
+      "roman": "Shaadi ke ghar mein, mithai ka ek poora dibba gayab ho gaya!",
+      "cap": "SHAADI MEIN {y MITHAI KA DIBBA} GAYAB!"
+    },
+    {
+      "text": "और इल्ज़ाम लगा किस पर? गरीब नौकर रामू पर।",
+      "roman": "Aur ilzaam laga kis par? Gareeb naukar Ramu par.",
+      "cap": "ILZAAM {g RAMU} PAR!"
+    },
+    {
+      "text": "धन्नू मामा ने सबके सामने चिल्लाकर कहा, ये चोर है!",
+      "roman": "Dhannu Mama ne sabke saamne chillaakar kaha, ye chor hai!",
+      "cap": "{y DHANNU MAMA}: {r YE CHOR HAI!}"
+    },
+    {
+      "text": "ऐसा शातिर मामा कभी देखा है?",
+      "roman": "Aisa shaatir mama kabhi dekha hai?",
+      "cap": "AISA {r SHAATIR MAMA} KABHI DEKHA HAI?"
+    },
+    {
+      "text": "रुको, शुरू से बताता हूँ।",
+      "roman": "Ruko, shuru se batata hoon.",
+      "cap": "RUKO, {y SHURU SE} BATATA HOON!"
+    },
+    {
+      "text": "एक तरफ़ सीधा-सादा रामू, जो हलवाई के साथ काम करता है।",
+      "roman": "Ek taraf seedha-saada Ramu, jo halwai ke saath kaam karta hai.",
+      "cap": "SEEDHA-SAADA {g RAMU}, HALWAI KA NAUKAR"
+    },
+    {
+      "text": "दूसरी तरफ़ धन्नू मामा, जो घर में दबंग हैं।",
+      "roman": "Doosri taraf Dhannu Mama, jo ghar mein dabang hain.",
+      "cap": "AUR {y DHANNU MAMA}, GHAR KA {r DABANG}"
+    },
+    {
+      "text": "शादी की रात हलवाई ने मिठाई का डिब्बा रामू को थमा दिया।",
+      "roman": "Shaadi ki raat halwai ne mithai ka dibba Ramu ko thama diya.",
+      "cap": "SHAADI KI RAAT, {g RAMU} KO {y DIBBA} SONPA",
+      "kicker": "shaadi ki raat"
+    },
+    {
+      "text": "रामू ने डिब्बा एक कोने में रखा और बोला, इसे कोई नहीं छुएगा।",
+      "roman": "Ramu ne dibba ek kone mein rakha aur bola, ise koi nahi chhuega.",
+      "cap": "\"ISE KOI NAHI CHHUEGA!\""
+    },
+    {
+      "text": "पर सुबह उठे तो डिब्बा खाली था!",
+      "roman": "Par subah uthe to dibba khaali tha!",
+      "cap": "DIBBA {r KHAALI!}",
+      "kicker": "agli subah"
+    },
+    {
+      "text": "धन्नू मामा ने तुरंत शोर मचाया। रामू ने ही खाया होगा!",
+      "roman": "Dhannu Mama ne turant shor machaya. Ramu ne hi khaya hoga!",
+      "cap": "{y DHANNU MAMA} NE {r RAMU PAR ILZAAM!}"
+    },
+    {
+      "text": "पंचायत बुलाई गई। मुंशी जी ने सबकी बात सुनी।",
+      "roman": "Panchayat bulaai gayi. Munshi ji ne sabki baat suni.",
+      "cap": "{b PANCHAYAT} MEIN {o MUNSHI JI}",
+      "kicker": "panchayat"
+    },
+    {
+      "text": "मामा ने ताना मारा, \"सबूत है तेरे पास?\" रामू चुप रहा।",
+      "roman": "Mama ne taana mara, \"Saboot hai tere paas?\" Ramu chup raha.",
+      "cap": "\"{r SABOOT} HAI TERE PAAS?\""
+    },
+    {
+      "text": "मुश्किल ये है। रामू के पास इतने पैसे नहीं कि जुर्माना भर सके।",
+      "roman": "Mushkil ye hai. Ramu ke paas itne paise nahi ki jurmana bhar sake.",
+      "cap": "{y PAISE} NAHI, {r JURMANA} KAUN BHARE?",
+      "kicker": "mushkil ye hai"
+    },
+    {
+      "text": "कोई गवाह भी नहीं, क्योंकि रात को सब सो रहे थे।",
+      "roman": "Koi gawaah bhi nahi, kyonki raat ko sab so rahe the.",
+      "cap": "KOI {r GAWAH NAHI}"
+    },
+    {
+      "text": "और मुंशी जी ने फ़ैसला सुनाया: पाँच हज़ार का जुर्माना!",
+      "roman": "Aur Munshi ji ne faisla sunaya: paanch hazaar ka jurmana!",
+      "cap": "{r ₹5000 JURMANA!}"
+    },
+    {
+      "text": "अब रामू के पास एक ही रास्ता है। चोर को पकड़ना।",
+      "roman": "Ab Ramu ke paas ek hi raasta hai. Chor ko pakadna.",
+      "cap": "{g CHOR KO PAKADNA!}"
+    },
+    {
+      "text": "तो बताओ, सिर्फ़ पाँच रुपये का सामान लेकर रामू चोर को कैसे पकड़े?",
+      "roman": "To batao, sirf paanch rupaye ka saaman lekar Ramu chor ko kaise pakde?",
+      "cap": "₹5 MEIN {y CHOR KO KAISE PAKDE?}",
+      "kicker": "toh batao"
+    },
+    {
+      "text": "जवाब कमेंट में लिखो। सही जवाब पार्ट टू में। तब तक फ़ॉलो ज़रूर करो!",
+      "roman": "Jawab comment mein likho. Sahi jawab Part 2 mein. Tab tak follow zaroor karo!",
+      "cap": "SAHI JAWAB: {y PART 2 MEIN!}"
+    }
+  ]
+}
