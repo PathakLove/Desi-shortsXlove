@@ -10,6 +10,14 @@ setCtx(cv.getContext('2d'));
 const OP = (window.OP = { ready: false });
 const q = new URLSearchParams(location.search);
 
+/** small corner credit on every frame; text comes from script.json "watermark" (default "Made by love") */
+function brandMark() {
+  const text = (OP.script && OP.script.watermark) || 'Made by love';
+  ctx.save(); ctx.font = '700 26px Inter, sans-serif'; ctx.textAlign = 'right'; ctx.textBaseline = 'alphabetic';
+  ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 6;
+  ctx.fillText(text, W - 36, H - 36); ctx.restore();
+}
+
 function draw(t) {
   t = clamp(t, 0, T.dur - 1e-4);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
@@ -25,6 +33,7 @@ function draw(t) {
   ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
   if (sh.over) { ctx.save(); sh.over(lt, d, t); ctx.restore(); }          // overlays that must not zoom (lists, cards)
   if (!q.has('nocap')) drawCaption(t);
+  brandMark();
   const fade = Math.min(clamp(t / 0.2), clamp((T.dur - t) / 0.35));
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
 }
