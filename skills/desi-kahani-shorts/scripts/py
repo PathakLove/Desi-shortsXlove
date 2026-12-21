@@ -1,0 +1,6 @@
+#!/bin/bash
+# Run Python from this skill's own environment (~/.desi-kahani/venv). Usage: bash "$SK/scripts/py" tools/mix.py .
+DK="${DESI_KAHANI_HOME:-$HOME/.desi-kahani}"
+export PYTHONUTF8=1 PYTHONIOENCODING=utf-8
+for p in "$DK/venv/bin/python" "$DK/venv/Scripts/python.exe"; do [ -x "$p" ] && exec "$p" "$@"; done
+echo "desi-kahani: Python environment not set up yet. Run: bash \"$(cd "$(dirname "$0")" && pwd)/setup.sh\"" >&2; exit 3
